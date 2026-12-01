@@ -58,6 +58,8 @@ def encrypt_value(plaintext: str) -> str:
 
 
 def decrypt_value(ciphertext: str) -> str:
+    if not ciphertext:
+        return ""
     return _fernet.decrypt(ciphertext.encode()).decode()
 
 
