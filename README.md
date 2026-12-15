@@ -338,6 +338,12 @@ Highlights:
 - [Symbol Format](docs/design/symbol-format.md) — OpenAlgo-compatible symbology
 - [Order Constants](docs/design/order-constants.md) — valid exchanges, products, pricetypes, actions
 
+## Openflare Technologies Ecosystem
+
+This project is part of the **Openflare Technologies Ecosystem**, created by **Rajandran R** and developed and maintained by **Openflare Technologies**.
+
+Website: [openflare.in](https://openflare.in)
+
 ## License
 
 AGPL-3.0
